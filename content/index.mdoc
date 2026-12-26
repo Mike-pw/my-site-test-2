@@ -1,10 +1,38 @@
 ---
-title: Your site is live
-description: A new Carapace site, already on the internet. Tell Claude what it is for and it builds your pages.
+title: Mike P, wedding and portrait photographer
+description: Mike P is a wedding and portrait photographer. See what he photographs and get in touch about your wedding date or a portrait session.
 ---
 
-# Your site is live
+# Mike P
 
-This is a placeholder page. Your site is already on the internet, and every change you approve goes live automatically.
+Wedding and portrait photographer.
 
-The next step is to tell Claude what your site is for. It will ask a few questions and build your pages.
+{% stack direction="row" gap="sm" %}
+{% button href="/work/" label="See my work" /%}
+
+{% button href="/contact/" label="Get in touch" tone="plain" /%}
+{% /stack %}
+
+{% section tone="accent" %}
+## What I photograph
+
+{% grid columns=2 %}
+{% card href="/work/#weddings" %}
+### Weddings
+
+Photographs of your wedding day.
+{% /card %}
+
+{% card href="/work/#portraits" %}
+### Portraits
+
+Portraits of one person, a couple or a family.
+{% /card %}
+{% /grid %}
+{% /section %}
+
+## Planning a wedding or a portrait?
+
+Tell me the date and what you have in mind, and I'll write back.
+
+[Email mike@performantweb.com](mailto:mike@performantweb.com)
